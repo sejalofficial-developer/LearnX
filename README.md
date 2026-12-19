@@ -117,3 +117,17 @@ node server/test-commerce-learning.js
 node server/test-admin-instructor.js
 ```
 *(All 26 automated unit & integration test suites passed with 0 errors).*
+
+## 📸 Project Screenshots
+
+### Home Page
+![LearnX Home Page](screenshots/homepage.png)
+
+### Signup Page
+![Signup Page](screenshots/signup.png)
+
+### Course Catalog
+![Course Catalog](screenshots/course-catalog.png)
+
+### Instructor Dashboard
+![Instructor Dashboard](screenshots/instructor-dashboard.png)
